@@ -1,0 +1,15 @@
+.home {
+  background-color: #0c0c20;
+  min-height: 100vh;
+}
+
+.hero-img {
+  border-radius: 20px;
+  width: 80%;
+  max-width: 700px;
+}
+
+.feature-img {
+  width: 100px;
+  height: 100px;
+}

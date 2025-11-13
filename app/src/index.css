@@ -1,0 +1,15 @@
+@import "tailwindcss";
+/* src/index.css */
+body {
+  background-color: #fffaf5;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background-color: #0c0c0c !important;
+}
+
+.btn-warning {
+  color: white !important;
+  font-weight: bold;
+}
